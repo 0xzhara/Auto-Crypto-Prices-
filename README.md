@@ -3,7 +3,7 @@
 Bot otomatis update harga **BTC** & **ETH** tiap 30 menit ⏳
 
 ## 💰 Crypto Prices
-> 🕒 2026-12-09 07:27:28 — BTC: $48263 | ETH: $1436.75
+> 🕒 2026-12-10 11:03:26 — BTC: $47895 | ETH: $1467.12
 
 ---
 
